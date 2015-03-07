@@ -20,7 +20,7 @@ NOTE: SGE can wait for one task to finish before another starts. See:
 https://sites.google.com/site/anshulkundaje/inotes/programming/clustersubmit/sun-grid-engine
 (search page for “wait”)
 
-### 1) Running the ensemble of cMonkey2 runs
+### Running the ensemble of cMonkey2 runs
 
 This is a 2-step process: In a first step, a script generates a number random subsets of a user-specified size together with a start script for executing on the cluster. Note that the script relies on the cmonkey-python project, so it is necessary to include it in the PYTHONPATH.
 
@@ -34,7 +34,7 @@ cp cmonkey_ensemble.py <your cmonkey directory>
 cd <your cmonkey directory>
 qsub <step-a-directory>/eco.sh
 
-### 2) Running FIMO
+### Running FIMO
 
 Description: FIMO step of the EGRIN2 pipeline. This program makes a script which can be submitted to an SGE scheduler on a cluster. The inputs to FIMO are the ‘post.tomtom.meme’ MEME files. fimo.py creates a batch script as well as subscripts (called fimo_script.sh).  The subscripts call FIMO for each cMonkey run’s MEME files. 
 
@@ -70,7 +70,7 @@ The output files are placed in fimo-outs/ in each <prefix>??? directory.
 TBD: What happens if there are multiple genomes/chromosomes?
 NOTE: Getting a lot of “pssm.c:956: build_motif_pssm: Assertion `(total_fg_likelihood - (double) w) < epsilon' failed.” errors and core dumps - but this seems to be only for certain motifs and doesn’t cause failure for the rest of a given run.
 
-### 3) Running Coding Fractions
+### Running Coding Fractions
 
 Description:  Coding fractions step of the EGRIN2 pipeline.  This program makes a script which can be submitted to an SGE scheduler on a cluster.  It will calculate the fraction of motifs from FIMO that are in not in coding regions or overlapping at the beginning of coding regions (i.e. potential regulatory motifs).
 
@@ -100,7 +100,7 @@ Output now just overwrites the bzipped fimo output files in fimo-outs/ in each <
 
 TBD: Don’t require num_runs parameter.
 
-### 4) Running TOMTOM
+### Running TOMTOM
 
 Description:  Run tomtom on cmonkey-python ensemble runs.  It extracts the PSSMs from the clusters over all runs for each gene and then TOMTOMs them against each other.
 
@@ -132,7 +132,7 @@ source qsub_tomtom.sh
 
 This will run the tomtom.py script for each gene to generate its MEME file and then run tomtom as described above.
 
-### 5) Motif Clustering
+### Motif Clustering
 
 This script uses pandas and python-igraph.
 
@@ -140,7 +140,7 @@ python egrin2-tools/postproc/motif_clustering.py --input_dir tomtom_out
 
 generates output files from mcl and a final motif_clusts.tsv.bz2 that summarizes the motif memberships of each cluster.
 
-### 6) Corem Discovery
+### Corem Discovery
 
 The corem discovery consists of a collection of tools, written in C, R and Python, so in order to coordinate these tools, there is a controlling script make_corem.sh. 
 
