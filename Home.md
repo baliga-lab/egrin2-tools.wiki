@@ -40,7 +40,7 @@ qsub <step-a-directory>/eco.sh
 
 ### Running FIMO
 
-Description: FIMO step of the EGRIN2 pipeline. This program makes a script which can be submitted to an SGE scheduler on a cluster. The inputs to FIMO are the ‘post.tomtom.meme’ MEME files. fimo.py creates a batch script as well as subscripts (called fimo_script.sh).  The subscripts call FIMO for each cMonkey run’s MEME files. 
+Description: FIMO step of the EGRIN2 pipeline. This program makes a script which can be submitted to an SGE scheduler on a cluster. The inputs to FIMO are the ‘`post.tomtom.meme`’ MEME files. `fimo.py` creates a batch script as well as subscripts (called `fimo_script.sh`).  The subscripts call FIMO for each cMonkey run’s MEME files. 
 
 This script assumes an ensemble run under a directory structure that 
 is as follows:
@@ -56,8 +56,8 @@ is as follows:
   |-- <this is where shell script will be run with qsub>
 ```
 
-Instructions:  Run resulting script (<name you choose>.sh) under <dir> as shown above.
-Note:  if you are using c-shell make sure to use the --csh flag when running this program.
+Instructions:  Run resulting script (`<name you choose>.sh`) under `<dir>` as shown above.
+Note:  if you are using c-shell make sure to use the `--csh` flag when running this program.
 
 Example to create qsub script:
 
@@ -65,7 +65,7 @@ Example to create qsub script:
 python egrin2-tools/postproc/fimo.py --user dreiss --csh --organism_name eco --seqs_file cache/Escherichia_coli_K12_NC_000913.2
 ```
 
-Note there is also an issue with the E-value format in some of the input meme files that cause FIMO to crash. Adding the ‘-f’ flag fixes those meme files as well.
+Note there is also an issue with the E-value format in some of the input meme files that cause FIMO to crash. Adding the ‘`-f`’ flag fixes those meme files as well.
 
 The command above will set up the batch shell script and all subscripts to run FIMO on all MEME files in all run directories. The batch script is formatted for an SGE scheduler.
 
@@ -78,7 +78,7 @@ qsub -q baliga qsub_fimo.sh
 The output files are placed in fimo-outs/ in each <prefix>??? directory.
 
 TBD: What happens if there are multiple genomes/chromosomes?
-NOTE: Getting a lot of “pssm.c:956: build_motif_pssm: Assertion `(total_fg_likelihood - (double) w) < epsilon' failed.” errors and core dumps - but this seems to be only for certain motifs and doesn’t cause failure for the rest of a given run.
+NOTE: Getting a lot of “`pssm.c:956: build_motif_pssm: Assertion `(total_fg_likelihood - (double) w) < epsilon' failed.`” errors and core dumps - but this seems to be only for certain motifs and doesn’t cause failure for the rest of a given run.
 
 ### Running Coding Fractions
 
@@ -97,7 +97,7 @@ is as follows:
   |-- <this is where a shell script will be run with qsub>
 ```
 
-Instructions:  Run the python script (egrin2-coding_fracs.py).  Run resulting script (<name you choose>.sh) under <dir> as shown above.  Note:  if you are using c-shell make sure to use the --csh flag when running this program.  
+Instructions:  Run the python script (`egrin2-coding_fracs.py`).  Run resulting script (`<name you choose>.sh`) under `<dir>` as shown above.  Note:  if you are using c-shell make sure to use the `--csh` flag when running this program.  
 
 Example to create qsub script:  
 
@@ -105,13 +105,13 @@ Example to create qsub script:
 python egrin2-tools/postproc/coding_fracs.py --num_runs 100 --organism_name eco --csh --features_file cache/Escherichia_coli_K12_features 
 ```
 
-This will generate a script called “coding_fracs_batch.sh” that when submitted will queue run_coding_fracs.py for each subdirectory:
+This will generate a script called `coding_fracs_batch.sh` that when submitted will queue `run_coding_fracs.py` for each subdirectory:
 
 ```
 qsub -q baliga qsub_coding_fracs.sh
 ```
 
-Output will be in each <prefix> directory named coding_fracs.tsv.
+Output will be in each `<prefix>` directory named coding_fracs.tsv.
 Output now just overwrites the bzipped fimo output files in fimo-outs/ in each <prefix>??? with an additional column for each motif: ‘in_coding_rgn’.
 
 TBD: Don’t require num_runs parameter.
@@ -146,9 +146,9 @@ for example,
 python egrin2-tools/postproc/tomtom.py --dir . --prefix eco-out- --targetdir tomtom_out --csh --user dreiss
 ```
 
-This will create multiple shell scripts in the <target directory>, default tomtom_out/, one for each gene. Each shell script will create a MEME file for all motifs in all clusters containing that gene, and then run tomtom to compare all of the gene’s motifs against each other.  
+This will create multiple shell scripts in the `<target directory>`, default `tomtom_out/`, one for each gene. Each shell script will create a MEME file for all motifs in all clusters containing that gene, and then run `tomtom` to compare all of the gene’s motifs against each other.  
 
-A simple c-shell script is also generated in <dir> to run all these scripts on the SGE cluster. Run it via:
+A simple c-shell script is also generated in `<dir>` to run all these scripts on the SGE cluster. Run it via:
 
 ```
 source qsub_tomtom.sh
@@ -164,7 +164,7 @@ This script uses pandas and python-igraph.
 python egrin2-tools/postproc/motif_clustering.py --input_dir tomtom_out
 ```
 
-generates output files from mcl and a final motif_clusts.tsv.bz2 that summarizes the motif memberships of each cluster.
+generates output files from `mcl` and a final `motif_clusts.tsv.bz2` that summarizes the motif memberships of each cluster.
 
 ### Corem Discovery
 
