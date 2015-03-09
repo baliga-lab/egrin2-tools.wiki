@@ -1,5 +1,7 @@
 # The EGRIN2 pipeline
 
+## Wiki available [here](http://nbviewer.ipython.org/github/scalefreegan/egrin2-tools/blob/master/doc/index.ipynb)
+
 including running multiple cMonkey2 runs and postprocessing the cMonkey2 results is as follows:
 
 1. Ensemble of cMonkey2 runs
