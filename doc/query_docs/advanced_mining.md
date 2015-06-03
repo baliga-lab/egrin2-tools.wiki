@@ -876,7 +876,7 @@ To do this we need to connect to the database.
 
     client = pymongo.MongoClient(host="localhost", port=27017 )
 
-Now we can query the `col_info` collection in our database. Here I am just returning the field called `additional_info`, which is where we store all of the optional annotations. These annotations come directly from the M3D database. The full databse schema is available for your reference on the [wiki](https://github.com/scalefreegan/egrin2-tools/wiki/Database-Schema).
+Now we can query the `col_info` collection in our database. Here I am just returning the field called `additional_info`, which is where we store all of the optional annotations. These annotations come directly from the M3D database. The full databse schema is available for your reference on the [wiki](https://github.com/baliga-lab/egrin2-tools/wiki/Database-Schema).
 
 
     client["eco_db"].col_info.find_one({"egrin2_col_name": "rb_del_rpoS_biofilm"}, {"_id": 0, "additional_info": 1})

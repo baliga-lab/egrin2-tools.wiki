@@ -58,7 +58,7 @@ To learn more about the underlying biological motivation for this type of model 
 
 These can be installed easily using [pip](http://pip.pypa.io/en/latest/index.html).
 
-In addition, to run the [ASSEMBLE](.//assemble) code you must compile the `C++` code provided in the [src directory](http://github.com/scalefreegan/egrin2-tools/tree/master/src). Instructions for compiling this code are available [here](.//cpp_scripts).
+In addition, to run the [ASSEMBLE](.//assemble) code you must compile the `C++` code provided in the [src directory](http://github.com/baliga-lab/egrin2-tools/tree/master/src). Instructions for compiling this code are available [here](.//cpp_scripts).
 
 <h2> MongoDB Database Schema </h2>
 
