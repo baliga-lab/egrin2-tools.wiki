@@ -1,5 +1,5 @@
 
-<h1 align="center"> Welcome to `EGRIN 2.0`</h1>
+<h1 align="center"> Welcome to `EGRIN 2.0` Tools</h1>
 <br>
 <img src="https://raw.githubusercontent.com/baliga-lab/egrin2-tools/master/header-photo.jpg">
 
