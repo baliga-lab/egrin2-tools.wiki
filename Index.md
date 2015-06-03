@@ -1,7 +1,7 @@
 
 <h1 align="center"> Welcome to `EGRIN 2.0`</h1>
 <br>
-<img src="https://github.com/baliga-lab/egrin2-tools/tree/master/header-photo.jpg">
+<img src="https://raw.githubusercontent.com/baliga-lab/egrin2-tools/master/header-photo.jpg">
 
 <br>
 These documents will introduce you to the `EGRIN 2.0` ensemble and all of its associated tools. 
