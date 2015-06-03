@@ -9,10 +9,10 @@
         <a style="color:black;text-decoration:none;" title="Build" href="build">
             <img src=".././css/iconmonstr-puzzle-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Assemble" href="../assemble_docs/assemble">
+        <a style="color:black;text-decoration:none;" title="Assemble" href="_docs/assemble">
             <img src=".././css/iconmonstr-puzzle-17-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Query" href="../query_docs/query">
+        <a style="color:black;text-decoration:none;" title="Query" href="_docs/query">
             <img src=".././css/iconmonstr-flask-3-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
 </div>
@@ -118,7 +118,7 @@ Users interested in building [custom scoring pipelines](https://github.com/balig
 Generating an ensemble configuration entails calling a single Python script. There are a number of required and optional parameters that can be passed to this command line function, which are described below:
 
 
-    %run ../../build/cMonkeyQSub.py -h
+    %run ..//cMonkeyQSub.py -h
 
     usage: cMonkeyQSub.py [-h] --organism ORGANISM --ratios RATIOS --targetdir
                           TARGETDIR [--numruns NUMRUNS] [--ncbi_code NCBI_CODE]
@@ -184,7 +184,7 @@ On the command line this would be called as follows:
 Optionally you can run this within the iPython, assuming this iPython notebook is running within the `egrin2-tools` Git repository.
 
 
-    %run ../../build/cMonkeyQSub.py --organism mtu --ratios ./static/example_files/ratios.csv --targetdir mtu-ens-2014 --numruns 5 --blocks ./static/example_files/blocks.csv --inclusion ./static/example_files/inclusion_blocks.csv --exclusion ./static/example_files/exclusion_blocks.csv --pipeline ./static/example_files/setenrich_pipeline.json --setenrich chipseq,tfoe --setenrich_files ./static/example_files/ChIPSeq.csv,./static/example_files/DE.csv --csh
+    %run ..//cMonkeyQSub.py --organism mtu --ratios ./static/example_files/ratios.csv --targetdir mtu-ens-2014 --numruns 5 --blocks ./static/example_files/blocks.csv --inclusion ./static/example_files/inclusion_blocks.csv --exclusion ./static/example_files/exclusion_blocks.csv --pipeline ./static/example_files/setenrich_pipeline.json --setenrich chipseq,tfoe --setenrich_files ./static/example_files/ChIPSeq.csv,./static/example_files/DE.csv --csh
 
     Choosing ensemble conditions
     Writing reports

@@ -9,10 +9,10 @@
         <a style="color:black;text-decoration:none;" title="Build" href="build">
             <img src=".././css/iconmonstr-puzzle-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Assemble" href="../assemble_docs/assemble">
+        <a style="color:black;text-decoration:none;" title="Assemble" href="_docs/assemble">
             <img src=".././css/iconmonstr-puzzle-17-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Query" href="../query_docs/query">
+        <a style="color:black;text-decoration:none;" title="Query" href="_docs/query">
             <img src=".././css/iconmonstr-flask-3-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
 </div>

@@ -6,13 +6,13 @@
         &nbsp;
         <b>|</b>
         &nbsp;
-        <a style="color:black;text-decoration:none;" title="Build" href="../build_docs/build">
+        <a style="color:black;text-decoration:none;" title="Build" href="_docs/build">
             <img src=".././css/iconmonstr-puzzle-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
         <a style="color:black;text-decoration:none;" title="Assemble" href="assemble">
             <img src=".././css/iconmonstr-puzzle-17-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Query" href="../query_docs/query">
+        <a style="color:black;text-decoration:none;" title="Query" href="_docs/query">
             <img src=".././css/iconmonstr-flask-3-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
 </div>
@@ -28,14 +28,14 @@ The `ASSEMBLE` functions post-process individual cMonkey2 runs. These steps incl
 - Aggregation of all ensemble info into MongoDB
 - Corem detection
 
-These tools return a MongoDB database that can be queried by the <a href="../query_docs/query">`QUERY` functions</a>
+These tools return a MongoDB database that can be queried by the <a href="_docs/query">`QUERY` functions</a>
 
 ### Requirements 
 
 For these scripts to work, you will need:
 
 - Access to a cluster running the SGE scheduler
-- A completed cMonkey2 ensemble (see [`BUILD`](../build_docs/build) documentation)
+- A completed cMonkey2 ensemble (see [`BUILD`](_docs/build) documentation)
 
 in addition to the system requirements listed on the [home page](../index)
 

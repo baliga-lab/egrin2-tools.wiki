@@ -6,13 +6,13 @@
         &nbsp;
         <b>|</b>
         &nbsp;
-        <a style="color:black;text-decoration:none;" title="Build" href="../build_docs/build">
+        <a style="color:black;text-decoration:none;" title="Build" href="_docs/build">
             <img src=".././css/iconmonstr-puzzle-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
         <a style="color:black;text-decoration:none;" title="Assemble" href="assemble">
             <img src=".././css/iconmonstr-puzzle-17-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Query" href="../query_docs/query">
+        <a style="color:black;text-decoration:none;" title="Query" href="_docs/query">
             <img src=".././css/iconmonstr-flask-3-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
 </div>
@@ -62,7 +62,7 @@ Additionally, the Python modules described on the [Home page](../index) are requ
 - `sql2mongoDB.py`: Merges individual cMonkey SQLite dbs and post-processing data into MongoDB
 
 
-    %run ../../assemble/assembler.py -h
+    %run ..//assembler.py -h
 
     usage: assembler.py [-h] --organism ORGANISM --ratios RATIOS --targetdir
                         TARGETDIR --ncbi_code NCBI_CODE [--cores CORES]
@@ -139,7 +139,7 @@ In this tutorial we will see how you would `ASSEMBLE` an *Escherichia coli* EGRI
 
 ### STEP 1: Generate optional input files
 
-First, let's explore the optional annotation files. Providing annotations for genes and conditions is a great way to enrich your analysis of the ensemble. You can get a better idea for the utility of these metainformation by following the [advanced mining tutorial](../query_docs/advanced_mining)
+First, let's explore the optional annotation files. Providing annotations for genes and conditions is a great way to enrich your analysis of the ensemble. You can get a better idea for the utility of these metainformation by following the [advanced mining tutorial](_docs/advanced_mining)
 
 #### `row_annot`
 
