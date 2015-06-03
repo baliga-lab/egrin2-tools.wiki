@@ -12,7 +12,7 @@ including running multiple cMonkey2 runs and postprocessing the cMonkey2 results
 
 #### A summary of running the EGRIN 2.0 postprocessing steps (1-6) is in a [Google doc](https://docs.google.com/a/systemsbiology.org/document/d/1-nRYloxRL-FgFRRzmhIixO0anv9uDJwxNJad1hq74To/edit?usp=sharing) for now.
 
-#### The wiki that describing initial "building" of cMonkey2 ensemble for submission to SGE cluster and subsequent "assembly" and "querying" of ensemble is available [here](./index)
+#### The wiki describing initial "building" of the cMonkey2 ensemble for submission to an SGE cluster and subsequent "assembly" and "querying" of ensemble is available [here](./index)
 
 ##### Note that there are also ipython notebook ("live") versions of these wiki documents, which can be accessed [here](http://nbviewer.ipython.org/github/baliga-lab/egrin2-tools/blob/master/doc/index)
 
