@@ -1,7 +1,7 @@
 
 <h1 align="center"> Welcome to `EGRIN 2.0`</h1>
 <br>
-<img src="../header-photo.jpg">
+<img src="./header-photo.jpg">
 
 <br>
 These documents will introduce you to the `EGRIN 2.0` ensemble and all of its associated tools. 
