@@ -14,16 +14,16 @@ Given a little bit of your time and patience, you will learn how to:
 <div align="center" vertical-align="middle">
 
     <a style="color:black;text-decoration:none;" title="Build" href="./build_docs/build.ipynb">
-        <img src="../css/iconmonstr-puzzle-icon-text.png" height = "150" width = "150" style="display:inline">
+        <img src="./css/iconmonstr-puzzle-icon-text.png" height = "150" width = "150" style="display:inline">
     </a>
     
     <a style="color:black;text-decoration:none;" title="Assemble" href="./assemble_docs/assemble.ipynb">
-        <img src="../css/iconmonstr-puzzle-17-icon-text.png" height = "150" width = "150" style="display:inline">
+        <img src="./css/iconmonstr-puzzle-17-icon-text.png" height = "150" width = "150" style="display:inline">
     </a>
 
 
     <a style="color:black;text-decoration:none;" title="Query" href="./query_docs/query.ipynb">
-        <img src="../css/iconmonstr-flask-3-icon-text.png" height = "150" width = "150" style="display:inline">
+        <img src="./css/iconmonstr-flask-3-icon-text.png" height = "150" width = "150" style="display:inline">
     </a>
 </div>
 
