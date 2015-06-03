@@ -14,7 +14,7 @@ Given a little bit of your time and patience, you will learn how to:
 <div align="center" vertical-align="middle">
 
     <a style="color:black;text-decoration:none;" title="Build" href="./build_docs/build.ipynb">
-        <img src="https://github.com/baliga-lab/egrin2-tools/tree/master/css/iconmonstr-puzzle-icon-text.png" height = "150" width = "150" style="display:inline">
+        <img src="https://raw.githubusercontent.com/baliga-lab/egrin2-tools/tree/master/css/iconmonstr-puzzle-icon-text.png" height = "150" width = "150" style="display:inline">
     </a>
     
     <a style="color:black;text-decoration:none;" title="Assemble" href="./assemble_docs/assemble.ipynb">
