@@ -1,7 +1,7 @@
 
 <h1 align="center"> Welcome to `EGRIN 2.0`</h1>
 <br>
-<img src="../header-photo.jpg">
+<img src="https://github.com/baliga-lab/egrin2-tools/tree/master/header-photo.jpg">
 
 <br>
 These documents will introduce you to the `EGRIN 2.0` ensemble and all of its associated tools. 
@@ -14,16 +14,16 @@ Given a little bit of your time and patience, you will learn how to:
 <div align="center" vertical-align="middle">
 
     <a style="color:black;text-decoration:none;" title="Build" href="./build_docs/build.ipynb">
-        <img src="../css/iconmonstr-puzzle-icon-text.png" height = "150" width = "150" style="display:inline">
+        <img src="https://github.com/baliga-lab/egrin2-tools/tree/master/css/iconmonstr-puzzle-icon-text.png" height = "150" width = "150" style="display:inline">
     </a>
     
     <a style="color:black;text-decoration:none;" title="Assemble" href="./assemble_docs/assemble.ipynb">
-        <img src="../css/iconmonstr-puzzle-17-icon-text.png" height = "150" width = "150" style="display:inline">
+        <img src="https://github.com/baliga-lab/egrin2-tools/tree/master/css/iconmonstr-puzzle-17-icon-text.png" height = "150" width = "150" style="display:inline">
     </a>
 
 
     <a style="color:black;text-decoration:none;" title="Query" href="./query_docs/query.ipynb">
-        <img src="../css/iconmonstr-flask-3-icon-text.png" height = "150" width = "150" style="display:inline">
+        <img src="https://github.com/baliga-lab/egrin2-tools/tree/master/css/iconmonstr-flask-3-icon-text.png" height = "150" width = "150" style="display:inline">
     </a>
 </div>
 
@@ -62,7 +62,7 @@ In addition, to run the [ASSEMBLE](./assemble_docs/assemble.ipynb) code you must
 
 <h2> MongoDB Database Schema </h2>
 
-The MongoDB Database Schema is available [here](../assemble/mongo_schema.ipynb)
+The MongoDB Database Schema is available [here](https://github.com/baliga-lab/egrin2-tools/tree/master/assemble/mongo_schema.ipynb)
 
 <h2> About this wiki </h2>
 
