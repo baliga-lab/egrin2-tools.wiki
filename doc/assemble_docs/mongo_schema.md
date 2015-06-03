@@ -1,11 +1,11 @@
 
 ## MongoDB schema
 
-EGRIN 2.0 uses MongoDB as its backend. By convention, the databases are named using an organism three-letter short code code followed by `_db`, e.g. the *E. coli* database is called `eco_db`. For a list of available databases, please consult our <a href = "../check_dbs.ipynb">Available Databases</a>. 
+EGRIN 2.0 uses MongoDB as its backend. By convention, the databases are named using an organism three-letter short code code followed by `_db`, e.g. the *E. coli* database is called `eco_db`. For a list of available databases, please consult our <a href = "../check_dbs">Available Databases</a>. 
 
 If you have assembled the database on your local machine, MongoDB typically stores its data in `/data/db/`.
 
-Please note that the <a href="assemble.ipynb">ASSEMBLE</a> scripts backup the database flat files (BSON) to a user specified target directory automatically.
+Please note that the <a href="assemble">ASSEMBLE</a> scripts backup the database flat files (BSON) to a user specified target directory automatically.
 
 ## Collections
 

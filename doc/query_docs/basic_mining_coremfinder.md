@@ -1,18 +1,18 @@
 
 <div align="right" vertical-align="middle" style="border: 2px solid;border-radius: 5px;background-color:lightgrey;padding:5px;padding-right:20px;padding-left:10px;">
-        <a style="color:black;text-decoration:none;" title="Home" href="../index.ipynb">
+        <a style="color:black;text-decoration:none;" title="Home" href="../index">
             <img src=".././css/iconmonstr-christmas-house-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
         &nbsp;
         <b>|</b>
         &nbsp;
-        <a style="color:black;text-decoration:none;" title="Build" href="../build_docs/build.ipynb">
+        <a style="color:black;text-decoration:none;" title="Build" href="../build_docs/build">
             <img src=".././css/iconmonstr-puzzle-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Assemble" href="../assemble_docs/assemble.ipynb">
+        <a style="color:black;text-decoration:none;" title="Assemble" href="../assemble_docs/assemble">
             <img src=".././css/iconmonstr-puzzle-17-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Query" href="query.ipynb">
+        <a style="color:black;text-decoration:none;" title="Query" href="query">
             <img src=".././css/iconmonstr-flask-3-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
 </div>
@@ -35,7 +35,7 @@ Typically, about half of the genes in the genome may be discovered in corems. Fo
 - condition-specific activity
 - edges contained in corem
 
-This function can be combined with the [`agglom` function](basic_mining_agglom.ipynb) to drive analysis of EGRIN 2.0 ensembles beyond genes contained in corems.
+This function can be combined with the [`agglom` function](basic_mining_agglom) to drive analysis of EGRIN 2.0 ensembles beyond genes contained in corems.
 
 ### Set-up
 
@@ -67,7 +67,7 @@ There are several dependencies that need to be satisfied, including:
 
 ### `find_corem_info()` function
 
-The `find_corem_info()` function is very similar to the [`agglom()` function](basic_mining_agglom.ipynb). Basically, it co-associates information about corems, where the infomration supplied and retrieved is modulated by defining the arguments: `x`, `x_type`, and `y_type`. 
+The `find_corem_info()` function is very similar to the [`agglom()` function](basic_mining_agglom). Basically, it co-associates information about corems, where the infomration supplied and retrieved is modulated by defining the arguments: `x`, `x_type`, and `y_type`. 
 
 The function returns the requested information about a corem.
 
@@ -148,7 +148,7 @@ First the arguments:
 - `x_type` indicates the type of `x`. This can include `gene`, `condition`, `gres`, and `edges`. Basically: "what is x?" The parameter typing is pretty flexible, so - for example - `rows` can be used instead of `genes`.
 - `y_type` is the type of. Again, `genes`, `conditions`, `gres`, or `edges`. 
 - `host` specifies where the MongoDB database is running. In this case it is running on a machine called `baligadev`. If you are hosting the database locally this would be `localhost`
-- `db` is the name of the database you want to perform the query in. Typically databases are specified by the three letter organism code (e.g., **eco**) followed by **_db**. A list of maintained databases is available <a href="../check_dbs.ipynb">here</a>.
+- `db` is the name of the database you want to perform the query in. Typically databases are specified by the three letter organism code (e.g., **eco**) followed by **_db**. A list of maintained databases is available <a href="../check_dbs">here</a>.
 
 Also notice that corems (like GREs) are named as integer values. 
 

@@ -1,18 +1,18 @@
 
 <div align="right" vertical-align="middle" style="border: 2px solid;border-radius: 5px;background-color:lightgrey;padding:5px;padding-right:20px;padding-left:10px;">
-        <a style="color:black;text-decoration:none;" title="Home" href="../index.ipynb">
+        <a style="color:black;text-decoration:none;" title="Home" href="../index">
             <img src=".././css/iconmonstr-christmas-house-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
         &nbsp;
         <b>|</b>
         &nbsp;
-        <a style="color:black;text-decoration:none;" title="Build" href="build.ipynb">
+        <a style="color:black;text-decoration:none;" title="Build" href="build">
             <img src=".././css/iconmonstr-puzzle-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Assemble" href="../assemble_docs/assemble.ipynb">
+        <a style="color:black;text-decoration:none;" title="Assemble" href="../assemble_docs/assemble">
             <img src=".././css/iconmonstr-puzzle-17-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Query" href="../query_docs/query.ipynb">
+        <a style="color:black;text-decoration:none;" title="Query" href="../query_docs/query">
             <img src=".././css/iconmonstr-flask-3-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
 </div>
@@ -47,7 +47,7 @@ We have provided [example files](./static/example_files/) for building an *Mycob
 
 [KJ Minch, TR Rustad, EJR Peterson, J Winkler, DJ Reiss, S Ma, M Hickey, W Brabant, B Morrison, S Turkaslan, C Mawhinney, JE Galagan, ND Price, NS Baliga, DR. Sherman. (2014). The DNA-binding network of Mycobacterium tuberculosis. *Nature Communications*](http://www.nature.com/ncomms/2015/150112/ncomms6829/full/ncomms6829.html)
 
-Additionally, the Python modules described on the [Home page](../index.ipynb) are required to run these scripts.
+Additionally, the Python modules described on the [Home page](../index) are required to run these scripts.
 
 ### Scripts
 

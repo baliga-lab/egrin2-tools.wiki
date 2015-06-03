@@ -1,18 +1,18 @@
 
 <div align="right" vertical-align="middle" style="border: 2px solid;border-radius: 5px;background-color:lightgrey;padding:5px;padding-right:20px;padding-left:10px;">
-        <a style="color:black;text-decoration:none;" title="Home" href="../index.ipynb">
+        <a style="color:black;text-decoration:none;" title="Home" href="../index">
             <img src=".././css/iconmonstr-christmas-house-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
         &nbsp;
         <b>|</b>
         &nbsp;
-        <a style="color:black;text-decoration:none;" title="Build" href="../build_docs/build.ipynb">
+        <a style="color:black;text-decoration:none;" title="Build" href="../build_docs/build">
             <img src=".././css/iconmonstr-puzzle-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Assemble" href="assemble.ipynb">
+        <a style="color:black;text-decoration:none;" title="Assemble" href="assemble">
             <img src=".././css/iconmonstr-puzzle-17-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Query" href="../query_docs/query.ipynb">
+        <a style="color:black;text-decoration:none;" title="Query" href="../query_docs/query">
             <img src=".././css/iconmonstr-flask-3-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
 </div>
@@ -30,7 +30,7 @@ In addition, they perform several post-processing steps, including: detection of
 ### Requirements
 
 - MongoDB >= 2.4.9
-- compiled C++ scripts for corem detection, available [here](cpp_scripts.ipynb)
+- compiled C++ scripts for corem detection, available [here](cpp_scripts)
 
 IMPORTANT: This tutorial currently assumes that `TOMTOM`, `MCL` and `FIMO` have already been run.
 
@@ -52,7 +52,7 @@ Optional:
 
 The format for these files will be described in detail below.
 
-Additionally, the Python modules described on the [Home page](../index.ipynb) are required to run these scripts.
+Additionally, the Python modules described on the [Home page](../index) are required to run these scripts.
 
 ### Scripts
 
@@ -139,7 +139,7 @@ In this tutorial we will see how you would `ASSEMBLE` an *Escherichia coli* EGRI
 
 ### STEP 1: Generate optional input files
 
-First, let's explore the optional annotation files. Providing annotations for genes and conditions is a great way to enrich your analysis of the ensemble. You can get a better idea for the utility of these metainformation by following the [advanced mining tutorial](../query_docs/advanced_mining.ipynb)
+First, let's explore the optional annotation files. Providing annotations for genes and conditions is a great way to enrich your analysis of the ensemble. You can get a better idea for the utility of these metainformation by following the [advanced mining tutorial](../query_docs/advanced_mining)
 
 #### `row_annot`
 
@@ -179,7 +179,7 @@ Assuming your terminal current working directory is within the *E. coli* ensembl
     
 We have included a small test ensemble (<u>*need to find a place to host this!!!*</u>). In this call we set `--n_resamples` to `0`. This means that you will not have to perform condition resampling for corems, which currently requires access to an SGE cluster. 
 
-The MongoDB Database Schema is available [here](mongo_schema.ipynb)
+The MongoDB Database Schema is available [here](mongo_schema)
 
 
 ### STEP 3: Run col_resample on SGE cluster

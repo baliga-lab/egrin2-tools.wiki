@@ -1,18 +1,18 @@
 
 <div align="right" vertical-align="middle" style="border: 2px solid;border-radius: 5px;background-color:lightgrey;padding:5px;padding-right:20px;padding-left:10px;">
-        <a style="color:black;text-decoration:none;" title="Home" href="../index.ipynb">
+        <a style="color:black;text-decoration:none;" title="Home" href="../index">
             <img src=".././css/iconmonstr-christmas-house-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
         &nbsp;
         <b>|</b>
         &nbsp;
-        <a style="color:black;text-decoration:none;" title="Build" href="../build_docs/build.ipynb">
+        <a style="color:black;text-decoration:none;" title="Build" href="../build_docs/build">
             <img src=".././css/iconmonstr-puzzle-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Assemble" href="../assemble_docs/assemble.ipynb">
+        <a style="color:black;text-decoration:none;" title="Assemble" href="../assemble_docs/assemble">
             <img src=".././css/iconmonstr-puzzle-17-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Query" href="query.ipynb">
+        <a style="color:black;text-decoration:none;" title="Query" href="query">
             <img src=".././css/iconmonstr-flask-3-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
 </div>
@@ -21,11 +21,11 @@
 
 *In this tutorial, we will visualize gene expression resulting from basic EGRIN `2.0` queries*
 
-*You can download a **blank slate** version of this tutorial for editing on your local machine [here](plot_expression_tutorial_blank.ipynb)*
+*You can download a **blank slate** version of this tutorial for editing on your local machine [here](plot_expression_tutorial_blank)*
 
 <h3> Preliminaries </h3>
 
-As described in the [System Requirements](index.ipynb), there are several dependencies that need to be satisfied to complete this tutorial, including:
+As described in the [System Requirements](index), there are several dependencies that need to be satisfied to complete this tutorial, including:
 
 - pymongo
 - numpy
@@ -222,7 +222,7 @@ Below are three examples, calling the `plotExpression` function with three diffe
 
 <h4> Putting it all together </h4>
 
-Here is the code. You can copy this to your own notebook or download a *blank slate* notebook [here](plot_expression_tutorial_blank.ipynb).
+Here is the code. You can copy this to your own notebook or download a *blank slate* notebook [here](plot_expression_tutorial_blank).
 
 
     # PLOT GENE EXPRESSION
