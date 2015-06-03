@@ -14,16 +14,16 @@ Given a little bit of your time and patience, you will learn how to:
 <div align="center" vertical-align="middle">
 
     <a style="color:black;text-decoration:none;" title="Build" href="./build_docs/build.ipynb">
-        <img src="https://raw.githubusercontent.com/baliga-lab/egrin2-tools/tree/master/css/iconmonstr-puzzle-icon-text.png" height = "150" width = "150" style="display:inline">
+        <img src="https://raw.githubusercontent.com/baliga-lab/egrin2-tools/master/css/iconmonstr-puzzle-icon-text.png" height = "150" width = "150" style="display:inline">
     </a>
     
     <a style="color:black;text-decoration:none;" title="Assemble" href="./assemble_docs/assemble.ipynb">
-        <img src="https://github.com/baliga-lab/egrin2-tools/tree/master/css/iconmonstr-puzzle-17-icon-text.png" height = "150" width = "150" style="display:inline">
+        <img src="https://raw.githubusercontent.com/baliga-lab/egrin2-tools/master/css/iconmonstr-puzzle-17-icon-text.png" height = "150" width = "150" style="display:inline">
     </a>
 
 
     <a style="color:black;text-decoration:none;" title="Query" href="./query_docs/query.ipynb">
-        <img src="https://github.com/baliga-lab/egrin2-tools/tree/master/css/iconmonstr-flask-3-icon-text.png" height = "150" width = "150" style="display:inline">
+        <img src="https://raw.githubusercontent.com/baliga-lab/egrin2-tools/master/css/iconmonstr-flask-3-icon-text.png" height = "150" width = "150" style="display:inline">
     </a>
 </div>
 
@@ -58,11 +58,11 @@ To learn more about the underlying biological motivation for this type of model 
 
 These can be installed easily using [pip](http://pip.pypa.io/en/latest/index.html).
 
-In addition, to run the [ASSEMBLE](./assemble_docs/assemble.ipynb) code you must compile the `C++` code provided in the [src directory](http://github.com/scalefreegan/egrin2-tools/tree/master/src). Instructions for compiling this code are available [here](./assemble_docs/cpp_scripts.ipynb).
+In addition, to run the [ASSEMBLE](./assemble_docs/assemble.ipynb) code you must compile the `C++` code provided in the [src directory](http://raw.githubusercontent.com/scalefreegan/egrin2-tools/master/src). Instructions for compiling this code are available [here](./assemble_docs/cpp_scripts.ipynb).
 
 <h2> MongoDB Database Schema </h2>
 
-The MongoDB Database Schema is available [here](https://github.com/baliga-lab/egrin2-tools/tree/master/assemble/mongo_schema.ipynb)
+The MongoDB Database Schema is available [here](https://raw.githubusercontent.com/baliga-lab/egrin2-tools/master/assemble/mongo_schema.ipynb)
 
 <h2> About this wiki </h2>
 
