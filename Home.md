@@ -10,9 +10,11 @@ including running multiple cMonkey2 runs and postprocessing the cMonkey2 results
 6. Corem discovery
 7. TBD: Inferelator!
 
-## Summary of running postprocessing steps (1-6) is in a [Google doc](https://docs.google.com/a/systemsbiology.org/document/d/1-nRYloxRL-FgFRRzmhIixO0anv9uDJwxNJad1hq74To/edit?usp=sharing) for now.
+### Summary of running postprocessing steps (1-6) is in a [Google doc](https://docs.google.com/a/systemsbiology.org/document/d/1-nRYloxRL-FgFRRzmhIixO0anv9uDJwxNJad1hq74To/edit?usp=sharing) for now.
 
-## Wiki that describes initial "building" of cMonkey2 ensemble for submission to SGE cluster and subsequent "assembly" and "querying" of ensemble is available [here](http://nbviewer.ipython.org/github/baliga-lab/egrin2-tools/blob/master/doc/index)
+### Wiki that describes initial "building" of cMonkey2 ensemble for submission to SGE cluster and subsequent "assembly" and "querying" of ensemble is available [here](./index)
+
+#### Note that there are also ipython notebook ("live") versions of these wiki documents, which can be accessed [here](http://nbviewer.ipython.org/github/baliga-lab/egrin2-tools/blob/master/doc/index)
 
 Code is now at https://github.com/baliga-lab/egrin2-tools
 
