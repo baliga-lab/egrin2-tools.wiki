@@ -55,6 +55,7 @@ To learn more about the underlying biological motivation for this type of model 
 * pymongo >= 2.7.2
 * scipy >= 0.13.3
 * statsmodels >= 0.6.1
+* requests >= 2.7.0
 
 These can be installed easily using [pip](http://pip.pypa.io/en/latest/index.html).
 
