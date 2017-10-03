@@ -2,7 +2,7 @@
             
 
 <div align="right" vertical-align="middle" style="border: 2px solid;border-radius: 5px;background-color:lightgrey;padding:5px;padding-right:20px;padding-left:10px;">
-        <a style="color:black;text-decoration:none;" title="Home" href="../index">
+        <a style="color:black;text-decoration:none;" title="Home" href="index">
            <img src="https://github.com/baliga-lab/egrin2-tools/blob/master/css/iconmonstr-christmas-house-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
         &nbsp;
@@ -11,10 +11,10 @@
         <a style="color:black;text-decoration:none;" title="Build" href="build">
             <img src="https://github.com/baliga-lab/egrin2-tools/blob/master/css/iconmonstr-puzzle-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Assemble" href="_docs/assemble">
+        <a style="color:black;text-decoration:none;" title="Assemble" href="assemble">
             <img src="https://github.com/baliga-lab/egrin2-tools/blob/master/css/iconmonstr-puzzle-17-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Query" href="_docs/query">
+        <a style="color:black;text-decoration:none;" title="Query" href="query">
             <img src="https://github.com/baliga-lab/egrin2-tools/blob/master/css/iconmonstr-flask-3-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
 </div>
