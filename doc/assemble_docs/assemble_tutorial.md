@@ -149,7 +149,7 @@ The row annotation file should look like the annotation file supplied by Microbe
 
 Here is an example annotation file for *E. coli* direct from MicrobesOnline, the file itself is available [here](./static/example_files/511145_geneInfo.tab).
 
-<img src="./static/row_annot.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/assemble_docs/static/row_annot.png" height = "75%" width = "75%" style="display:inline">
 
 #### `col_annot`
 
@@ -159,7 +159,7 @@ Please note that the file format is different here. Each row contains a particul
 
 The `col_annot` file should look like the tab-delimited file depicted below. You can download an *E. coli* `col_annot` file to use as a template [here](./static/example_files/E_coli_v4_Build_6.experiment_feature_descriptions.tsv)
 
-<img src="./static/experiment_annotation.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/assemble_docs/static/experiment_annotation.png" height = "75%" width = "75%" style="display:inline">
 
 ### STEP 2: Run `assembler.py`
 
