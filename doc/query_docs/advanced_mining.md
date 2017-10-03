@@ -6,10 +6,10 @@
         &nbsp;
         <b>|</b>
         &nbsp;
-        <a style="color:black;text-decoration:none;" title="Build" href="_docs/build">
+        <a style="color:black;text-decoration:none;" title="Build" href="build">
             <img src="https://github.com/baliga-lab/egrin2-tools/blob/master/css/iconmonstr-puzzle-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
-        <a style="color:black;text-decoration:none;" title="Assemble" href="_docs/assemble">
+        <a style="color:black;text-decoration:none;" title="Assemble" href="assemble">
             <img src="https://github.com/baliga-lab/egrin2-tools/blob/master/css/iconmonstr-puzzle-17-icon.svg" height = "30" width = "30" style="display:inline">
         </a>
         <a style="color:black;text-decoration:none;" title="Query" href="query">
