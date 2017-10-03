@@ -202,7 +202,7 @@ If the scripts run successfully, they should print the messages above, populate 
 
 Global report of the ensemble run compositions.
 
-<img src="./static/ensembleReport_runs.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/build_docs/static/ensembleReport_runs.png" height = "75%" width = "75%" style="display:inline">
 
 The columns of this report file signify:
 
@@ -216,7 +216,7 @@ The columns of this report file signify:
 
 Extends `blocks.csv`. Reports how often each condition was included in the ensemble.
 
-<img src="./static/ensembleReport_cols.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/build_docs/static/ensembleReport_cols.png" height = "75%" width = "75%" style="display:inline">
 
 The columns of this report file signify:
 
@@ -228,7 +228,7 @@ The columns of this report file signify:
 
 Reports how often each `block` was included in the ensemble.
 
-<img src="./static/ensembleReport_blocks.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/build_docs/static/ensembleReport_blocks.png" height = "75%" width = "75%" style="display:inline">
 
 The columns of this report file signify:
 
@@ -240,7 +240,7 @@ The columns of this report file signify:
 
 Reports how often each `inclusion block` was included in the ensemble.
 
-<img src="./static/ensembleReport_inclusion.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/build_docs/static/ensembleReport_inclusion.png" height = "75%" width = "75%" style="display:inline">
 
 The columns of this report file signify:
 
@@ -255,7 +255,7 @@ The columns of this report file signify:
 
 Reports how often each `exclusion block` was excluded in the ensemble.
 
-<img src="./static/ensembleReport_exclusion.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/build_docs/static/ensembleReport_exclusion.png" height = "75%" width = "75%" style="display:inline">
 
 The columns of this report file signify:
 
