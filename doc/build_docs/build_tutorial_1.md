@@ -71,13 +71,13 @@ First, let's explore the required files.
 
 A Tab-delimited or Comma-separated file containing a matrix of gene expression values across all conditions. Rows should correspond to genes and columns to individual conditions, as in the example file below.
 
-<img src="./static/ratios.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/build_docs/static/ratios.png" height = "75%" width = "75%" style="display:inline">
 
 #### `blocks.csv`
 
 A Tab-delimited or Comma-separated file containing the block membership for each experiment in the dataset as below.
 
-<img src="./static/blocks.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/build_docs/static/blocks.png" height = "75%" width = "75%" style="display:inline">
 
 #### `inclusion_blocks.csv`
 
@@ -87,7 +87,7 @@ Each group of `blocks` should be separated by `:::`, as indicated in the templat
 
 The `block.sample.num` column is not required, but can be useful for evaluating the blocks.
 
-<img src="./static/inclusion_blocks.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/build_docs/static/inclusion_blocks.png" height = "75%" width = "75%" style="display:inline">
 
 #### `exclusion_blocks.csv`
 
@@ -97,7 +97,7 @@ The format for the `exclusion blocks` is the same as the `inclusion blocks` befo
 
 Again, the `block.sample.num` column is not required.
 
-<img src="./static/exclusion_blocks.png" height = "75%" width = "75%" style="display:inline">
+<img src="https://github.com/baliga-lab/egrin2-tools/blob/master/doc/build_docs/static/exclusion_blocks.png" height = "75%" width = "75%" style="display:inline">
 
 Each of these files need to be supplied by the user. 
 
