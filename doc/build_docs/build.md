@@ -1,7 +1,7 @@
 
 <div align="right" vertical-align="middle" style="border: 2px solid;border-radius: 5px;background-color:lightgrey;padding:5px;padding-right:20px;padding-left:10px;">
         <a style="color:black;text-decoration:none;" title="Home" href="../index">
-            <img src="[[css/iconmonstr-christmas-house-icon.png]]" height = "30" width = "30" style="display:inline">
+            <img src="[[/css/iconmonstr-christmas-house-icon.png]]" height = "30" width = "30" style="display:inline">
         </a>
         &nbsp;
         <b>|</b>
